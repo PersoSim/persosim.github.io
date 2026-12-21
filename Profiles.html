@@ -1,0 +1,952 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="de" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile und Profilbearbeitung &mdash; Dokumentation PersoSim 1.8.0</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+      <link rel="stylesheet" type="text/css" href="_static/custom.css?v=3cd5b4a7" />
+
+  
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=c861b278"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+      <script src="_static/copybutton.js?v=f281be69"></script>
+      <script src="_static/translations.js?v=9bf55d28"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Stichwortverzeichnis" href="genindex.html" />
+    <link rel="search" title="Suche" href="search.html" />
+    <link rel="next" title="Technische Details" href="TechnicalDetailsManual.html" />
+    <link rel="prev" title="PersoSim Simulator" href="Using.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+  <a href="index.html" class="icon icon-home"> PersoSim</a>
+  <div class="persosim-version">Version 1.8.0</div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Dokumentation durchsuchen" aria-label="Dokumentation durchsuchen" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="Intro.html">Einführung</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="Intro.html#zielgruppe">Zielgruppe</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Intro.html#sponsor-und-zertifizierung">Sponsor und Zertifizierung</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="News.html">Neuigkeiten</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="News.html#android-smart-card-emulator-version-4-0">Android Smart Card Emulator Version 4.0</a></li>
+<li class="toctree-l2"><a class="reference internal" href="News.html#persosim-1-8-mit-neuer-oberflache-und-integriertem-editor">PersoSim 1.8 mit neuer Oberfläche und integriertem Editor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="News.html#persosim-1-6-veroffentlicht-mit-anbindung-an-comprion-cl-verify">PersoSim 1.6 veröffentlicht mit Anbindung an Comprion CL Verify</a></li>
+<li class="toctree-l2"><a class="reference internal" href="News.html#experimentelle-version-veroffentlicht-fur-chameleon-mini">Experimentelle Version veröffentlicht für Chameleon Mini</a></li>
+<li class="toctree-l2"><a class="reference internal" href="News.html#persosim-version-1-4-veroffentlicht-mit-remote-schnittstelle-und-verbessertem-logging">PersoSim Version 1.4 veröffentlicht mit Remote-Schnittstelle und verbessertem Logging</a></li>
+<li class="toctree-l2"><a class="reference internal" href="News.html#persosim-version-1-2-veroffentlicht">PersoSim Version 1.2 veröffentlicht</a></li>
+<li class="toctree-l2"><a class="reference internal" href="News.html#windows-treiber-jetzt-signiert">Windows-Treiber jetzt signiert</a></li>
+<li class="toctree-l2"><a class="reference internal" href="News.html#persosim-version-1-1-veroffentlicht">PersoSim Version 1.1 veröffentlicht</a></li>
+<li class="toctree-l2"><a class="reference internal" href="News.html#persosim-fur-macos-veroffentlicht">PersoSim für macOS veröffentlicht</a></li>
+<li class="toctree-l2"><a class="reference internal" href="News.html#persosim-version-1-0-0-veroffentlicht">PersoSim Version 1.0.0 veröffentlicht</a></li>
+<li class="toctree-l2"><a class="reference internal" href="News.html#persosim-prasentation-im-rahmen-der-dif-ag-eid">PersoSim-Präsentation im Rahmen der DIF AG eID</a></li>
+<li class="toctree-l2"><a class="reference internal" href="News.html#weiterentwicklung-von-persosim-gestartet">Weiterentwicklung von PersoSim gestartet</a></li>
+<li class="toctree-l2"><a class="reference internal" href="News.html#persosim-0-18-3-veroffentlicht">PersoSim 0.18.3 veröffentlicht</a></li>
+<li class="toctree-l2"><a class="reference internal" href="News.html#persosim-jetzt-auch-auf-der-bsi-website">PersoSim jetzt auch auf der BSI-Website</a></li>
+<li class="toctree-l2"><a class="reference internal" href="News.html#persosim-0-17-2-veroffentlicht">PersoSim 0.17.2 veröffentlicht</a></li>
+<li class="toctree-l2"><a class="reference internal" href="News.html#secuview-berichtet-uber-persosim">secuview berichtet über PersoSim</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="Using.html">PersoSim Simulator</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="Using.html#benutzeroberflache">Benutzeroberfläche</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Using.html#auswahl-eines-profils">Auswahl eines Profils</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Using.html#auswahl-der-technologie">Auswahl der Technologie</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Using.html#smartphone-als-kartenleser">Smartphone als Kartenleser</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Using.html#simulation">Simulation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Using.html#logging-fenster">Logging-Fenster</a></li>
+</ul>
+</li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Profile und Profilbearbeitung</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#standardprofile">Standardprofile</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#ubersicht-der-musterkarten-npa">Übersicht der Musterkarten (nPA)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#ubersicht-der-musterkarten-eat">Übersicht der Musterkarten (eAT)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#ubersicht-der-musterkarten-unionsburgerkarte">Übersicht der Musterkarten (Unionsbürgerkarte)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#sonderprofile">Sonderprofile</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#profile-bearbeiten">Profile bearbeiten</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#daten-bearbeiten">Daten bearbeiten</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#prufung-der-eingaben">Prüfung der Eingaben</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#speichern-eines-profils">Speichern eines Profils</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#expertenmodus">Expertenmodus</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="TechnicalDetailsManual.html">Technische Details</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="manual/Simulator.html">Simulator</a></li>
+<li class="toctree-l2"><a class="reference internal" href="manual/Controller.html">PersoSim Controller</a></li>
+<li class="toctree-l2"><a class="reference internal" href="manual/Technik.html">Technik</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="manual/Technik.html#einfuhrung">Einführung</a></li>
+<li class="toctree-l3"><a class="reference internal" href="manual/Technik.html#varianten-des-personalausweises">Varianten des Personalausweises</a></li>
+<li class="toctree-l3"><a class="reference internal" href="manual/Technik.html#open-source-projekte-im-kontext-des-personalausweises">Open-Source-Projekte im Kontext des Personalausweises</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="manual/TrustPoints.html">Trust Point für Terminal Authentication</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="manual/TrustPoints.html#anpassungen-von-ta-trust-points-innerhalb-einer-bestehenden-personalisierung">Anpassungen von TA Trust Points innerhalb einer bestehenden Personalisierung</a></li>
+<li class="toctree-l3"><a class="reference internal" href="manual/TrustPoints.html#andern-eines-bestehenden-trust-points">Ändern eines bestehenden Trust Points</a></li>
+<li class="toctree-l3"><a class="reference internal" href="manual/TrustPoints.html#hinzufugen-eines-weiteren-trust-points-zu-einem-bestehenden-trust-anchor">Hinzufügen eines weiteren Trust Points zu einem bestehenden Trust Anchor</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="Installation.html">Installation</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="Installation.html#systemvoraussetzungen">Systemvoraussetzungen</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Installation.html#installationsanleitung">Installationsanleitung</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="Installation.html#installation-des-persosim-simulators">Installation des PersoSim-Simulators</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Installation.html#installation-des-treibers">Installation des Treibers</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="Installation.html#windows">Windows</a></li>
+<li class="toctree-l4"><a class="reference internal" href="Installation.html#linux">Linux</a></li>
+<li class="toctree-l4"><a class="reference internal" href="Installation.html#macos">macOS</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="Installation.html#start-anleitung">Start-Anleitung</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="Installation.html#simulator">Simulator</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Installation.html#android-optional">Android (optional)</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="FAQ.html">Häufig gestellte Fragen (FAQs)</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="FAQ.html#community">Community</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="FAQ.html#wie-kann-ich-mich-als-entwickler-an-der-persosim-community-beteiligen">Wie kann ich mich als Entwickler an der PersoSim-Community beteiligen?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="FAQ.html#wo-findet-man-den-quellcode-zum-simulator-persosim">Wo findet man den Quellcode zum Simulator PersoSim?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="FAQ.html#gibt-es-trainings-im-kontext-persosim">Gibt es Trainings im Kontext PersoSim?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="FAQ.html#gibt-es-veroffentlichungen-zum-thema-persosim">Gibt es Veröffentlichungen zum Thema PersoSim?</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="FAQ.html#einsatz-des-simulators">Einsatz des Simulators</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="FAQ.html#welche-betriebssysteme-werden-unterstutzt">Welche Betriebssysteme werden unterstützt?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="FAQ.html#wie-lauten-die-pin-und-die-can-fur-die-verwendeten-profile">Wie lauten die PIN und die CAN für die verwendeten Profile?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="FAQ.html#wird-fur-den-simulator-spezielle-hardware-benotigt">Wird für den Simulator spezielle Hardware benötigt?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="FAQ.html#welche-zertifikate-werden-fur-die-mitgelieferten-profile-verwendet-und-wo-findet-man-diese">Welche Zertifikate werden für die mitgelieferten Profile verwendet und wo findet man diese?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="FAQ.html#wie-kann-man-eigene-profile-erstellen">Wie kann man eigene Profile erstellen?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="FAQ.html#wie-kann-man-die-selbstauskunft-in-der-ausweisapp-mit-persosim-verwenden">Wie kann man die Selbstauskunft in der AusweisApp mit PersoSim verwenden?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="FAQ.html#warum-lasst-sich-der-treiber-unter-windows-nicht-mehr-installieren">Warum lässt sich der Treiber unter Windows nicht mehr installieren?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="FAQ.html#wie-kann-man-das-pseudonym-fur-ein-profil-andern">Wie kann man das Pseudonym für ein Profil ändern?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="FAQ.html#warum-wird-unter-macos-angezeigt-dass-die-persosim-datei-defekt-sei">Warum wird unter macOS angezeigt, dass die PersoSim-Datei defekt sei?</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="Publication.html">Publikationen</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">PersoSim</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Profile und Profilbearbeitung</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/Profiles.md.txt" rel="nofollow"> Quelltext anzeigen</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="profile-und-profilbearbeitung">
+<h1>Profile und Profilbearbeitung<a class="headerlink" href="#profile-und-profilbearbeitung" title="Link to this heading"></a></h1>
+<section id="standardprofile">
+<span id="profile"></span><h2>Standardprofile<a class="headerlink" href="#standardprofile" title="Link to this heading"></a></h2>
+<p>In PersoSim werden nicht nur typische Profile, wie sie im physischen Personalausweis verwendet werden, genutzt, sondern auch Profile des elektronischen Aufenthaltstitels (eAT), der eID-Karte für Unionsbürger (UB) sowie Sonderprofile für besondere Testfälle. Alle Profile nutzen als PIN die 123456 (Ausnahme: nPA_02 mit der Transport-PIN 12345), als CAN die 500540 und als PUK die 9876543210. Der Entsperrzähler der PUK steht bei allen Profilen auf 10.</p>
+<p>Die folgenden Tabellen geben die Daten der mit PersoSim ausgelieferten Profile wieder, so wie sie im Bereich <strong>Retrieved Data</strong> angezeigt werden. Datumsangaben stehen im Format JJJJ-MM-TT; „XX“ markiert unbekannte Teile eines unvollständigen Geburtsdatums. „(nicht vorhanden)“ bedeutet, dass das Profil die Datengruppe nicht enthält; ein leeres Feld bedeutet, dass die Datengruppe ohne Inhalt vorhanden ist. „␣“ steht für ein Leerzeichen am Anfang oder Ende eines Werts.</p>
+<section id="ubersicht-der-musterkarten-npa">
+<span id="musterkarten-npa"></span><h3>Übersicht der Musterkarten (nPA)<a class="headerlink" href="#ubersicht-der-musterkarten-npa" title="Link to this heading"></a></h3>
+<p>Die Musterkarten des klassischen Personalausweises decken sowohl gewöhnliche als auch seltenere, aber zulässige Sonderfälle ab. Musterkarte nPA_10 demonstriert dabei die maximal zulässigen Feldlängen gemäß <a class="reference external" href="https://www.gesetze-im-internet.de/pauswv/anlage_3.html">PAuswV Anlage 3</a> Nr. 10. Die Profile nPA_12 und nPA_13 enthalten zusammen den vollständigen zulässigen Zeichensatz (<a class="reference external" href="https://docs.xoev.de/datentyp.schriftzeichen/%C3%BCbersicht">DIN 91379</a> in der Einschränkung der <a class="reference external" href="https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/Technische-Richtlinien/TR-nach-Thema-sortiert/tr03123/TR-03123_node.html">BSI TR-03123</a> Teil 3); statt Namen enthalten ihre Datengruppen die zulässigen Zeichen in aufsteigender Reihenfolge.</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Feld</p></th>
+<th class="head"><p>nPA_01_E-MUSTERMANN</p></th>
+<th class="head"><p>nPA_02_A-MUSTERMANN</p></th>
+<th class="head"><p>nPA_03_J-MUSTERMANN</p></th>
+<th class="head"><p>nPA_04_COSIC</p></th>
+<th class="head"><p>nPA_05_A-OEZMEN</p></th>
+<th class="head"><p>nPA_06_H-VON-DREBENBUSCH-DALGOSSEN</p></th>
+<th class="head"><p>nPA_07_A-LERCH</p></th>
+<th class="head"><p>nPA_08_K-HILLEBRANDT</p></th>
+<th class="head"><p>nPA_09_UNDER-16</p></th>
+<th class="head"><p>nPA_10_LONG-FIELDS</p></th>
+<th class="head"><p>nPA_11_EXPIRED</p></th>
+<th class="head"><p>nPA_12_SUPPORTED_CHARACTERS_1</p></th>
+<th class="head"><p>nPA_13_SUPPORTED_CHARACTERS_2</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Besonderheiten</p></td>
+<td><p>Referenzkarte, alle Felder belegt</p></td>
+<td><p>ohne Staatsangehörigkeit und Geburtsname (Ausgabe vor 01.11.2019); Transport-PIN 12345</p></td>
+<td><p>drei Vornamen, Geburtsname mit Namenszusatz, Ordensname, Doktorgrad</p></td>
+<td><p>kein Vorname („—“), unvollständiges Geburtsdatum (Jahr und Monat)</p></td>
+<td><p>Geburtsdatum nur Jahr, ohne Staatsangehörigkeit und Geburtsname, ẞ in den Daten</p></td>
+<td><p>Vorname mit Bindestrich, Adelsprädikate, zwei Doktorgrade</p></td>
+<td><p>keine Straße (nur Gemeinde), langer Geburtsort mit Abkürzung</p></td>
+<td><p>keine Wohnung in Deutschland, daher DG18 leer</p></td>
+<td><p>minderjährig, früheres Gültigkeitsende</p></td>
+<td><p>maximale Feldlängen</p></td>
+<td><p>Gültigkeit abgelaufen</p></td>
+<td><p>erste Hälfte des zulässigen Zeichensatzes (DIN 91379 gemäß BSI TR-03123 Teil 3), Zeichen in aufsteigender Reihenfolge</p></td>
+<td><p>zweite Hälfte des zulässigen Zeichensatzes; mit nPA_12 vollständig, einschließlich der nur für Orte und Titel zulässigen Zeichen</p></td>
+</tr>
+<tr class="row-odd"><td><p>Dokumenttyp (DG1)</p></td>
+<td><p>ID</p></td>
+<td><p>ID</p></td>
+<td><p>ID</p></td>
+<td><p>ID</p></td>
+<td><p>ID</p></td>
+<td><p>ID</p></td>
+<td><p>ID</p></td>
+<td><p>ID</p></td>
+<td><p>ID</p></td>
+<td><p>ID</p></td>
+<td><p>ID</p></td>
+<td><p>ID</p></td>
+<td><p>ID</p></td>
+</tr>
+<tr class="row-even"><td><p>Ausgebender Staat (DG2)</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+</tr>
+<tr class="row-odd"><td><p>Gültig bis (DG3)</p></td>
+<td><p>2036-11-30</p></td>
+<td><p>2036-11-30</p></td>
+<td><p>2036-11-30</p></td>
+<td><p>2036-11-30</p></td>
+<td><p>2036-11-30</p></td>
+<td><p>2036-11-30</p></td>
+<td><p>2036-11-30</p></td>
+<td><p>2036-11-30</p></td>
+<td><p>2036-11-30</p></td>
+<td><p>2036-11-30</p></td>
+<td><p>2025-11-30</p></td>
+<td><p>2036-11-30</p></td>
+<td><p>2036-11-30</p></td>
+</tr>
+<tr class="row-even"><td><p>Vorname(n) (DG4)</p></td>
+<td><p>ERIKA</p></td>
+<td><p>ANDRÉ</p></td>
+<td><p>JOHANNA EDELTRAUT LISBETH</p></td>
+<td><p>—</p></td>
+<td><p>AĞÇA</p></td>
+<td><p>HANS-GÜNTHER</p></td>
+<td><p>ANNEKATHRIN</p></td>
+<td><p>KARL</p></td>
+<td><p>LILLY</p></td>
+<td><p>AFGFGFGFGFGFGFGFGFGFGFGFGFGFGFGFGFGFGFGFGFGFGFGFGFGFGFGFGFGFGFGFGFGFGFGFGFGFGFGZ</p></td>
+<td><p>HILDEGARD</p></td>
+<td><p>N̄N̆N̦OPP̀P̄P̕P̣QRR̆R̥R̥̄SS̀S̄S̛̄S̱TT̀T̄T̈T̕T̛UU̇VWXYZZ̀Z̄Z̆Z̈Z̧</p></td>
+<td><p>ǨǩǪǫǬǭǮǯǰǴǵǸǹǺǻǼǽǾǿȒȓȘșȚțȞȟȧȨȩȪȫȬȭȮȯȰȱȲȳəɨʒʹʺʾʿˈˌḂḃḆḇḊḋḌḍḎḏḐḑḜḝḞḟḠḡḢḣḤḥḦḧḨḩḪḫḯḰḱ</p></td>
+</tr>
+<tr class="row-odd"><td><p>Familienname (DG5)</p></td>
+<td><p>MUSTERMANN</p></td>
+<td><p>MUSTERMANN</p></td>
+<td><p>MUSTERMANN</p></td>
+<td><p>ĆOSIĆ</p></td>
+<td><p>ÖZM̂EN</p></td>
+<td><p>VON DREBENBUSCH-DALGOẞEN</p></td>
+<td><p>LERCH</p></td>
+<td><p>HILLEBRANDT</p></td>
+<td><p>SCHUSTER</p></td>
+<td><p>ABCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCZ</p></td>
+<td><p>MÜLLER</p></td>
+<td><p>␣‘,-.AA̋BCC̀C̄C̆C̈C̕C̣C̦C̨̆DD̂EFF̀F̄GG̀HH̄H̦H̱IJJ́J̌KK̀K̂K̄K̇K̕K̛K̦K͟HK͟hLL̂L̥L̥̄L̦MM̀M̂M̆M̐NN̂</p></td>
+<td><p>İıĲĳĴĵĶķĸĹĺĻļĽľĿŀŁłŃńŅņŇňŉŊŋŌōŎŏŐőŒœŔŕŖŗŘřŚśŜŝŞşŠšŢţŤťŦŧŨũŪūŬŭŮůŰűŲųŴŵŶŷŸŹźŻżŽŽ̦Ž̧žž̦ž̧ƇƈƏƗƠơƯưƷǍǎǏǐǑǒǓǔǕǖǗǘǙǚǛǜǞǟǢǣǤǥǦǧ</p></td>
+</tr>
+<tr class="row-even"><td><p>Ordens-/Künstlername (DG6)</p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p>ORDENSSCHWESTER JOHANNA</p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p>FREIHERR ZU MÖCKERN-WINDENSBERG</p></td>
+<td><p></p></td>
+<td><p>GRAF V. LÝSKY</p></td>
+<td><p></p></td>
+<td><p>AJKJKJKJKJKJKJKJKJKJKJKJKJKJKJKZ</p></td>
+<td><p></p></td>
+<td><p>ĈĉĊċČČ̕Č̣čč̕č̣ĎďĐđĒēĔĕĖėĘę</p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-odd"><td><p>Doktorgrad (DG7)</p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p>DR.</p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p>DR.EH.DR.</p></td>
+<td><p></p></td>
+<td><p>DR.HC.</p></td>
+<td><p></p></td>
+<td><p>AHIHIHIHIHIHIHIHIHIHIHIHIHIHIHIZ</p></td>
+<td><p></p></td>
+<td><p>ĚěĜĝĞğĠġĢģĤĥĦħĨĩĪĪ́īī́ĬĭĮį</p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-even"><td><p>Geburtsdatum (DG8)</p></td>
+<td><p>1984-08-12</p></td>
+<td><p>2001-06-17</p></td>
+<td><p>1968-04-21</p></td>
+<td><p>1994-09-XX</p></td>
+<td><p>1989-XX-XX</p></td>
+<td><p>1946-01-25</p></td>
+<td><p>1976-07-05</p></td>
+<td><p>1972-06-17</p></td>
+<td><p>2021-03-30</p></td>
+<td><p>2000-01-01</p></td>
+<td><p>1959-02-04</p></td>
+<td><p>1970-01-01</p></td>
+<td><p>1970-01-01</p></td>
+</tr>
+<tr class="row-odd"><td><p>Geburtsort (DG9)</p></td>
+<td><p>BERLIN</p></td>
+<td><p>FRANKFURT (ODER)</p></td>
+<td><p>MÜNCHEN</p></td>
+<td><p>PRIŠTINA</p></td>
+<td><p>DESSAU-ROẞLAU</p></td>
+<td><p>BREMERHAVEN</p></td>
+<td><p>BAD KÖNIGSHOFEN I. GRABFELD</p></td>
+<td><p>TRIER</p></td>
+<td><p>MÜHLHAUSEN/THÜRINGEN</p></td>
+<td><p>ALMLMLMLMLMLMLMLMLMLMLMLMLMLMLMLMLMLMLMLMLMLMLMLMLMLMLMLMLMLMLMLMLMLMLMLMLMLMLMZ</p></td>
+<td><p>SAARBRÜCKEN</p></td>
+<td><p>l̂l̥l̥̄l̦mm̀m̂m̆m̐nn̂n̄n̆n̦opp̀p̄p̕p̣qrr̆r̥r̥̄ss̀s̄s̛̄s̱tt̀t̄t̕</p></td>
+<td><p>ảẤấẦầẨẩẪẫẬậẮắẰằẲẳẴẵẶặẸẹẺẻẼẽẾếỀềỂểỄễỆệỈỉỊịỌỌ̈ọọ̈ỎỏỐốỒồỔổỖỗỘộỚớỜờỞởỠỡỢợỤỤ̄Ụ̈ụụ̄ụ̈Ủ</p></td>
+</tr>
+<tr class="row-even"><td><p>Staatsangehörigkeit (DG10)</p></td>
+<td><p>D</p></td>
+<td><p>(nicht vorhanden)</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>(nicht vorhanden)</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+</tr>
+<tr class="row-odd"><td><p>Geburtsname (DG13)</p></td>
+<td><p>GABLER</p></td>
+<td><p></p></td>
+<td><p>VON MÜLLER-SCHWARZENBERG</p></td>
+<td><p></p></td>
+<td><p>(nicht vorhanden)</p></td>
+<td><p>WEIẞ</p></td>
+<td><p>BJØRNSON</p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p>ADEDEDEDEDEDEDEDEDEDEDEDEDEDEDEDEDEDEDEDEDEDEDEDEDEDEDEDEDEDEDEDEDEDEDEDEDEDEDEZ</p></td>
+<td><p></p></td>
+<td><p>`aa̋bcc̀c̄c̆c̈c̕c̣c̦c̨̆dd̂eff̀f̄gg̀hh̄h̦ijj́kk̀k̂k̄k̇k̕k̛k̦k͟hl</p></td>
+<td><p>ḲḲ̄ḳḳ̄ḴḵḶḷḺḻṀṁṂṃṄṅṆṇṈṉṒṓṔṕṖṗṘṙṚṛṞṟṠṡṢṢ̄ṣṣ̄ṪṫṬṬ̄ṭṭ̄ṮṯẀẁẂẃẄẅẆẇẌẍẎẏẐẑẒẓẔẕẖẗẞẠẠ̈ạạ̈Ả</p></td>
+</tr>
+<tr class="row-even"><td><p>Anschrift (DG17)</p></td>
+<td><p>HEIDESTRAẞE 17, KÖLN, D, 51147</p></td>
+<td><p>EHM-WELK-STRAẞE 33, LÜBBENAU/SPREEWALD, D, 03222</p></td>
+<td><p>BOUCHÉSTR. 68 A, BERLIN, D, 12059</p></td>
+<td><p>F4 14-15, MANNHEIM, D, 68159</p></td>
+<td><p>GROẞENHAINER STR. 133/135, DRESDEN, D, 01129</p></td>
+<td><p>WEG NR. 12 8E, HAMBURG, D, 22043</p></td>
+<td><p>HALLE (SAALE), D, 06108</p></td>
+<td><p>keine Wohnung in Deutschland</p></td>
+<td><p>MARIENSTRAẞE 144, EISENACH, D, 99817</p></td>
+<td><p>APQPQPQPQPQPQPQPQPQPQPQPQPQPQPQPQPQPQPQPQPQPQPQPQZ, ANONONONONONONONONONONONONONONONONONONOZ, D, A12345678Z</p></td>
+<td><p>HARKORTSTR. 58, DORTMUND, D, 44225</p></td>
+<td><p>t̛uu̇vwxyzz̀z̄z̆z̈z̧~¨´·ÀÁÂÃÄÅÆÇÇ̆ÈÉÊËÌÍ, ÎÏÐÑÒÓÔÕÖØÙÚÛÛ̄ÜÝÞßàáâãäåæçç̆èéê, ëìíîïðñòóôõöøùúûû̄üýþÿÿ́ĀāĂăĄąĆć, D, 00000</p></td>
+<td><p>ủỨứỪừỬửỮữỰựỲỳỴỵỶỷỸỹ’‡, !“#$%&amp;()*+/0123456789:;&lt;=&gt;?&#64;[\]^_{|}¡¢£¥, §©ª«¬®¯°±²³µ¶¹º»¿×÷€, D, 00000</p></td>
+</tr>
+<tr class="row-odd"><td><p>Wohnort-ID (DG18)</p></td>
+<td><p>02760503150000</p></td>
+<td><p>02761200660196</p></td>
+<td><p>02761100000000</p></td>
+<td><p>02760802220000</p></td>
+<td><p>02761406120000</p></td>
+<td><p>02760200000000</p></td>
+<td><p>02760200000000</p></td>
+<td><p></p></td>
+<td><p>02761600560000</p></td>
+<td><p>02761100000000</p></td>
+<td><p>02760509130000</p></td>
+<td><p></p></td>
+<td><p></p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="ubersicht-der-musterkarten-eat">
+<span id="musterkarten-eat"></span><h3>Übersicht der Musterkarten (eAT)<a class="headerlink" href="#ubersicht-der-musterkarten-eat" title="Link to this heading"></a></h3>
+<p>Die Musterkarten des elektronischen Aufenthaltstitels enthalten zusätzlich die Datengruppen DG19 und DG20 (Nebenbestimmungen). Der Dokumenttyp (DG1) ist AR, AS oder AF.</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Feld</p></th>
+<th class="head"><p>eAT_01_K-SATO</p></th>
+<th class="head"><p>eAT_02_A-PAZ</p></th>
+<th class="head"><p>eAT_03_S-ESQUIVEL</p></th>
+<th class="head"><p>eAT_04_A-MACDIARMID</p></th>
+<th class="head"><p>eAT_05_W-SOYINKA</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Besonderheiten</p></td>
+<td><p>japanische Staatsangehörigkeit, o mit Makron</p></td>
+<td><p>Geburtsdatum nur Jahr, i mit Akut, Hausnummernbereich</p></td>
+<td><p>Geburtsort außerhalb des Staats der Staatsangehörigkeit, o mit Akut</p></td>
+<td><p>Doktorgrad, zweizeilige Straßenangabe</p></td>
+<td><p>Anschrift ohne Region, kapverdische Staatsangehörigkeit</p></td>
+</tr>
+<tr class="row-odd"><td><p>Dokumenttyp (DG1)</p></td>
+<td><p>AR</p></td>
+<td><p>AS</p></td>
+<td><p>AF</p></td>
+<td><p>AR</p></td>
+<td><p>AF</p></td>
+</tr>
+<tr class="row-even"><td><p>Ausgebender Staat (DG2)</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+</tr>
+<tr class="row-odd"><td><p>Gültig bis (DG3)</p></td>
+<td><p>2036-11-30</p></td>
+<td><p>2036-11-30</p></td>
+<td><p>2036-11-30</p></td>
+<td><p>2036-11-30</p></td>
+<td><p>2036-11-30</p></td>
+</tr>
+<tr class="row-even"><td><p>Vorname(n) (DG4)</p></td>
+<td><p>KENZABURŌ</p></td>
+<td><p>ALFONSO GARCÍA</p></td>
+<td><p>SOFIA PEREZ</p></td>
+<td><p>ALANIS</p></td>
+<td><p>WANGARI</p></td>
+</tr>
+<tr class="row-odd"><td><p>Familienname (DG5)</p></td>
+<td><p>SATŌ</p></td>
+<td><p>PAZ</p></td>
+<td><p>ESQUIVEL</p></td>
+<td><p>MACDIARMID</p></td>
+<td><p>SOYINKA</p></td>
+</tr>
+<tr class="row-even"><td><p>Ordens-/Künstlername (DG6)</p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-odd"><td><p>Doktorgrad (DG7)</p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p>DR.</p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-even"><td><p>Geburtsdatum (DG8)</p></td>
+<td><p>1940-05-18</p></td>
+<td><p>1969-XX-XX</p></td>
+<td><p>1990-10-03</p></td>
+<td><p>1989-06-01</p></td>
+<td><p>2000-09-24</p></td>
+</tr>
+<tr class="row-odd"><td><p>Geburtsort (DG9)</p></td>
+<td><p>YOKOHAMA</p></td>
+<td><p>TIJUANA</p></td>
+<td><p>CÓRDOBA</p></td>
+<td><p>WELLINGTON CITY</p></td>
+<td><p>PRAIA</p></td>
+</tr>
+<tr class="row-even"><td><p>Staatsangehörigkeit (DG10)</p></td>
+<td><p>JPN</p></td>
+<td><p>MEX</p></td>
+<td><p>URY</p></td>
+<td><p>NZL</p></td>
+<td><p>CPV</p></td>
+</tr>
+<tr class="row-odd"><td><p>Geburtsname (DG13)</p></td>
+<td><p>KAWABATA</p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p>RUTHERFORD</p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-even"><td><p>Anschrift (DG17)</p></td>
+<td><p>DASBACHSTRAẞE 15 B, TRIER, RHEINLAND-PFALZ, D, 54292</p></td>
+<td><p>KLOSTERMARK 70-80, OLDENBURG, NIEDERSACHSEN, D, 26135</p></td>
+<td><p>POSTSTRAẞE 72, EISENHÜTTENSTADT, BRANDENBURG, D, 15890</p></td>
+<td><p>GRAF-STAUFFENBERG-KASERNE, GEBÄUDE 80, BINGER STR. 28, SIGMARINGEN, BADEN-WÜRTTEMBERG, D, 72488</p></td>
+<td><p>FRANKENSTRAẞE 210, NÜRNBERG, D, 90461</p></td>
+</tr>
+<tr class="row-odd"><td><p>Wohnort-ID (DG18)</p></td>
+<td><p>02760702110000</p></td>
+<td><p>02760304030000</p></td>
+<td><p>02761200670120</p></td>
+<td><p>02760804370104</p></td>
+<td><p>02760905640000</p></td>
+</tr>
+<tr class="row-even"><td><p>Nebenbestimmungen I (DG19)</p></td>
+<td><p>LOREM IPSUM</p></td>
+<td><p>LOREM IPSUM</p></td>
+<td><p></p></td>
+<td><p>LOREM IPSUM</p></td>
+<td><p>(nicht vorhanden)</p></td>
+</tr>
+<tr class="row-odd"><td><p>Nebenbestimmungen II (DG20)</p></td>
+<td><p>DOLOR SIT AMET</p></td>
+<td><p>DOLOR SIT AMET</p></td>
+<td><p></p></td>
+<td><p>(nicht vorhanden)</p></td>
+<td><p>(nicht vorhanden)</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="ubersicht-der-musterkarten-unionsburgerkarte">
+<span id="musterkarten-ub"></span><h3>Übersicht der Musterkarten (Unionsbürgerkarte)<a class="headerlink" href="#ubersicht-der-musterkarten-unionsburgerkarte" title="Link to this heading"></a></h3>
+<p>Die Musterkarten der eID-Karte für Unionsbürger decken u. a. einen Wohnsitz im Ausland, mehrere Vor- und Nachnamen sowie diakritische und skandinavische Sonderzeichen ab.</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Feld</p></th>
+<th class="head"><p>UB_01_M-MUSTERMANN</p></th>
+<th class="head"><p>UB_02_T-MARTINIK</p></th>
+<th class="head"><p>UB_03_M-GARCIA-LOPEZ</p></th>
+<th class="head"><p>UB_04_P-O-RUDAI</p></th>
+<th class="head"><p>UB_05_A-LAERKE</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Besonderheiten</p></td>
+<td><p>finnische Staatsangehörigkeit, Wohnort in Deutschland</p></td>
+<td><p>Wohnort im Vereinigten Königreich, DG18 nur Ländercode</p></td>
+<td><p>Ordensname und Doktorgrad, mehrere Vor- und Nachnamen</p></td>
+<td><p>unvollständiges Geburtsdatum, Künstlername, Adresse aus Quadratestadt</p></td>
+<td><p>Staatsangehörigkeit, Wohnsitz und DG18 unterscheiden sich, skandinavische Sonderzeichen</p></td>
+</tr>
+<tr class="row-odd"><td><p>Dokumenttyp (DG1)</p></td>
+<td><p>UB</p></td>
+<td><p>UB</p></td>
+<td><p>UB</p></td>
+<td><p>UB</p></td>
+<td><p>UB</p></td>
+</tr>
+<tr class="row-even"><td><p>Ausgebender Staat (DG2)</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+</tr>
+<tr class="row-odd"><td><p>Gültig bis (DG3)</p></td>
+<td><p>2036-11-30</p></td>
+<td><p>2036-11-30</p></td>
+<td><p>2036-11-30</p></td>
+<td><p>2036-11-30</p></td>
+<td><p>2036-11-30</p></td>
+</tr>
+<tr class="row-even"><td><p>Vorname(n) (DG4)</p></td>
+<td><p>MAIJA</p></td>
+<td><p>TOMÁŠ KAREL</p></td>
+<td><p>MARIA ELENA INÊS</p></td>
+<td><p>PADDY</p></td>
+<td><p>ÅSA</p></td>
+</tr>
+<tr class="row-odd"><td><p>Familienname (DG5)</p></td>
+<td><p>MUSTERMANN</p></td>
+<td><p>MARTINÍK</p></td>
+<td><p>GARCIA LÓPEZ</p></td>
+<td><p>Ó RUDAÍ</p></td>
+<td><p>LÆRKE</p></td>
+</tr>
+<tr class="row-even"><td><p>Ordens-/Künstlername (DG6)</p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p>SCHWESTER ANNA</p></td>
+<td><p>MISTER BARISTA</p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-odd"><td><p>Doktorgrad (DG7)</p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p>DR.</p></td>
+<td><p>DR.HC.</p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-even"><td><p>Geburtsdatum (DG8)</p></td>
+<td><p>1988-04-21</p></td>
+<td><p>1961-08-17</p></td>
+<td><p>1964-08-12</p></td>
+<td><p>1953-09-XX</p></td>
+<td><p>1995-06-12</p></td>
+</tr>
+<tr class="row-odd"><td><p>Geburtsort (DG9)</p></td>
+<td><p>KANKAANPÄÄ</p></td>
+<td><p>MÜNCHEN</p></td>
+<td><p>GRANADA</p></td>
+<td><p>BALLYCLOUGH</p></td>
+<td><p>OSLO</p></td>
+</tr>
+<tr class="row-even"><td><p>Staatsangehörigkeit (DG10)</p></td>
+<td><p>FIN</p></td>
+<td><p>CZE</p></td>
+<td><p>ESP</p></td>
+<td><p>IRL</p></td>
+<td><p>DNK</p></td>
+</tr>
+<tr class="row-odd"><td><p>Geburtsname (DG13)</p></td>
+<td><p>MEIKÄLÄINEN</p></td>
+<td><p>VOMÁČKA</p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p>BJØRNSON</p></td>
+</tr>
+<tr class="row-even"><td><p>Anschrift (DG17)</p></td>
+<td><p>HEIDESTRAẞE 17, KÖLN, D, 51147</p></td>
+<td><p>56 CROWN STREET, LONDON, GBR, W1H 8BR</p></td>
+<td><p>AMTSPLATZ 4A, EISENACH, D, 99817</p></td>
+<td><p>R3 3-5, MANNHEIM, D, 68161</p></td>
+<td><p>AHLSTRÖMINKATU 2, KONTIOLAHTI, FIN, 81100</p></td>
+</tr>
+<tr class="row-odd"><td><p>Wohnort-ID (DG18)</p></td>
+<td><p>02760503150000</p></td>
+<td><p>08260000000000</p></td>
+<td><p>02761600560000</p></td>
+<td><p>02760802220000</p></td>
+<td><p>02460000000000</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="sonderprofile">
+<span id="musterkarten-sp"></span><h3>Sonderprofile<a class="headerlink" href="#sonderprofile" title="Link to this heading"></a></h3>
+<p>Die Sonderprofile unter <strong>Unsupported Profiles</strong> bilden Fälle ab, die ein Terminal erkennen und korrekt behandeln muss. Bis auf SP_01 basieren sie auf der Musterkarte nPA_01.</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Feld</p></th>
+<th class="head"><p>SP_01_UNSUPPORTED_CHARACTERS_1</p></th>
+<th class="head"><p>SP_02_UNSUPPORTED_CHARACTERS_2</p></th>
+<th class="head"><p>SP_03_PROTOCOL_CAV2_ONLY</p></th>
+<th class="head"><p>SP_04_PROTOCOL_CAV3_ONLY</p></th>
+<th class="head"><p>SP_05_PROTOCOL_CA_NOT_SUPPORTED</p></th>
+<th class="head"><p>SP_06_PROTOCOL_TA_NOT_SUPPORTED</p></th>
+<th class="head"><p>SP_07_DG_ALL_EMPTY</p></th>
+<th class="head"><p>SP_08_DG_SHIFTED</p></th>
+<th class="head"><p>SP_09_DG_DG5_TAG_REMOVED</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Besonderheiten</p></td>
+<td><p>Textfelder nur mit nicht zulässigen Zeichen; Dokumenttyp, Staatsangehörigkeit, Datumsangaben, Land und PLZ gültig</p></td>
+<td><p>nPA_01 mit den drei Zeichen, die das Schema der BSI TR-03123 ausschließt, im Vornamen (DG4) und als Doktorgrad (DG7)</p></td>
+<td><p>nur Chip Authentication v2; CAv3 und Pseudonymous Signature Authentication werden weder angekündigt noch ausgeführt</p></td>
+<td><p>nur Chip Authentication v3; CAv2 wird weder angekündigt noch ausgeführt</p></td>
+<td><p>keine Chip Authentication (weder CAv2 noch CAv3) und keine Pseudonymous Signature Authentication</p></td>
+<td><p>keine Terminal Authentication; CAv2 und CAv3 wie bei nPA_01</p></td>
+<td><p>alle Felder aller Datengruppen leer (vorhanden, aber ohne Inhalt); PACE mit der MRZ funktioniert weiterhin</p></td>
+<td><p>Inhalt jeder Datengruppe um ein Feld weitergerückt, jedes Feld falsch belegt</p></td>
+<td><p>DG5 ohne Datengruppen-Tag gespeichert; übrige Datengruppen wie nPA_01</p></td>
+</tr>
+<tr class="row-odd"><td><p>Dokumenttyp (DG1)</p></td>
+<td><p>ID</p></td>
+<td><p>ID</p></td>
+<td><p>ID</p></td>
+<td><p>ID</p></td>
+<td><p>ID</p></td>
+<td><p>ID</p></td>
+<td><p></p></td>
+<td><p>HEIDESTRAẞE 17, KÖLN, , D, 51147</p></td>
+<td><p>ID</p></td>
+</tr>
+<tr class="row-even"><td><p>Ausgebender Staat (DG2)</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p>D</p></td>
+</tr>
+<tr class="row-odd"><td><p>Gültig bis (DG3)</p></td>
+<td><p>2036-11-30</p></td>
+<td><p>2036-11-30</p></td>
+<td><p>2036-11-30</p></td>
+<td><p>2036-11-30</p></td>
+<td><p>2036-11-30</p></td>
+<td><p>2036-11-30</p></td>
+<td><p></p></td>
+<td><p>D</p></td>
+<td><p>2036-11-30</p></td>
+</tr>
+<tr class="row-even"><td><p>Vorname(n) (DG4)</p></td>
+<td><p>ΡΣΤΥΦΧΨΩΪΫάέήίΰαβγδεζηθικλμ</p></td>
+<td><p>ERIKA ē̍ō̍ḗ</p></td>
+<td><p>ERIKA</p></td>
+<td><p>ERIKA</p></td>
+<td><p>ERIKA</p></td>
+<td><p>ERIKA</p></td>
+<td><p></p></td>
+<td><p>GABLER</p></td>
+<td><p>ERIKA</p></td>
+</tr>
+<tr class="row-odd"><td><p>Familienname (DG5)</p></td>
+<td><p> ¤¦¸¼½¾ē̍ō̍ƒʰʳˆ˜ˢΆΈΉΊΌΎΏΐΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠ</p></td>
+<td><p>MUSTERMANN</p></td>
+<td><p>MUSTERMANN</p></td>
+<td><p>MUSTERMANN</p></td>
+<td><p>MUSTERMANN</p></td>
+<td><p>MUSTERMANN</p></td>
+<td><p></p></td>
+<td><p>02760503150000</p></td>
+<td><p>MUSTERMANN</p></td>
+</tr>
+<tr class="row-even"><td><p>Ordens-/Künstlername (DG6)</p></td>
+<td><p>⁷⁸⁹ⁿ₀₁₂₃₄₅₆</p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p>D</p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-odd"><td><p>Doktorgrad (DG7)</p></td>
+<td><p>₇₈₉™∞≤≥</p></td>
+<td><p>ē̍ō̍ḗ</p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p>ERIKA</p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-even"><td><p>Geburtsdatum (DG8)</p></td>
+<td><p>1970-01-01</p></td>
+<td><p>1984-08-12</p></td>
+<td><p>1984-08-12</p></td>
+<td><p>1984-08-12</p></td>
+<td><p>1984-08-12</p></td>
+<td><p>1984-08-12</p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p>1984-08-12</p></td>
+</tr>
+<tr class="row-odd"><td><p>Geburtsort (DG9)</p></td>
+<td><p>ИЙКЛМНОПРСТУФХЦЧШЩЪЬЮЯабвгд</p></td>
+<td><p>BERLIN</p></td>
+<td><p>BERLIN</p></td>
+<td><p>BERLIN</p></td>
+<td><p>BERLIN</p></td>
+<td><p>BERLIN</p></td>
+<td><p></p></td>
+<td><p>19840812</p></td>
+<td><p>BERLIN</p></td>
+</tr>
+<tr class="row-even"><td><p>Staatsangehörigkeit (DG10)</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p>D</p></td>
+<td><p></p></td>
+<td><p>ID</p></td>
+<td><p>D</p></td>
+</tr>
+<tr class="row-odd"><td><p>Geburtsname (DG13)</p></td>
+<td><p>νξοπρςστυφχψωϊϋόύώЍАБВГДЕЖЗ</p></td>
+<td><p>GABLER</p></td>
+<td><p>GABLER</p></td>
+<td><p>GABLER</p></td>
+<td><p>GABLER</p></td>
+<td><p>GABLER</p></td>
+<td><p></p></td>
+<td><p>MUSTERMANN</p></td>
+<td><p>GABLER</p></td>
+</tr>
+<tr class="row-even"><td><p>Anschrift (DG17)</p></td>
+<td><p>ежзийклмнопрстуфх, цчшщъьюяѝᵈᵗḗ‘‚, “”„†…‰′″‹›⁰⁴⁵⁶, D, 00000</p></td>
+<td><p>HEIDESTRAẞE 17, KÖLN, D, 51147</p></td>
+<td><p>HEIDESTRAẞE 17, KÖLN, D, 51147</p></td>
+<td><p>HEIDESTRAẞE 17, KÖLN, D, 51147</p></td>
+<td><p>HEIDESTRAẞE 17, KÖLN, D, 51147</p></td>
+<td><p>HEIDESTRAẞE 17, KÖLN, D, 51147</p></td>
+<td><p></p></td>
+<td><p>BERLIN</p></td>
+<td><p>HEIDESTRAẞE 17, KÖLN, D, 51147</p></td>
+</tr>
+<tr class="row-odd"><td><p>Wohnort-ID (DG18)</p></td>
+<td><p></p></td>
+<td><p>02760503150000</p></td>
+<td><p>02760503150000</p></td>
+<td><p>02760503150000</p></td>
+<td><p>02760503150000</p></td>
+<td><p>02760503150000</p></td>
+<td><p></p></td>
+<td><p>20361130</p></td>
+<td><p>02760503150000</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="profile-bearbeiten">
+<span id="chap-profilesedit"></span><h2>Profile bearbeiten<a class="headerlink" href="#profile-bearbeiten" title="Link to this heading"></a></h2>
+<p>Der früher separate PersoSim Editor ist seit Version 1.8 in PersoSim integriert. Eigene Profile entstehen, indem ein vorhandenes Profil, z. B. eines der mitgelieferten Profile, in der Profilauswahl bearbeitet und unter neuem Namen gespeichert wird. Profile bestehen weiterhin aus einer XML-Datei mit der Endung „.perso“, die alle relevanten Informationen für die Simulation enthält; der Anwender muss diese Datei aber nicht direkt bearbeiten.</p>
+<section id="daten-bearbeiten">
+<h3>Daten bearbeiten<a class="headerlink" href="#daten-bearbeiten" title="Link to this heading"></a></h3>
+<p>Alle Felder im Bereich <strong>Retrieved Data</strong> der Profilauswahl lassen sich direkt bearbeiten, eine eigene Schaltfläche zum Bearbeiten gibt es nicht. Mit der ersten Änderung wechselt der Bereich in den Bearbeitungsmodus: Die Überschrift lautet dann „Edit Retrieved Data“ und endet mit einem „*“, ebenso tragen geänderte Felder und ihre Abschnitte das Suffix „*“. Wird die letzte Änderung zurückgenommen, endet der Bearbeitungsmodus wieder.</p>
+<p>Im Abschnitt <strong>eID</strong> stehen die Datengruppen des Profils. Einige Felder bieten zusätzliche Hilfen:</p>
+<ul class="simple">
+<li><p><strong>DG1: Document type</strong> und <strong>DG10: Nationality</strong> sind Auswahllisten, die auch freie Eingaben erlauben. Bei DG10 zeigt ein Tooltip den Namen des Landes. Wird der Dokumenttyp auf einen Aufenthaltstitel (AR, AS, AF) geändert, kommen die Datengruppen DG19 und DG20 hinzu; beim Wechsel weg von einem Aufenthaltstitel fragt PersoSim vorher, da DG19 und DG20 mit ihrem Inhalt entfernt werden.</p></li>
+<li><p><strong>DG17: Address</strong> ist in die Felder Straße, Ort, Bundesland bzw. Region, Ländercode und Postleitzahl gegliedert. Mit <strong>Free Text Place</strong> lässt sich die Anschrift als freier Text eingeben, <strong>NO PLACE INFO</strong> steht für eine fehlende Angabe.</p></li>
+<li><p><strong>DG18: Municipality ID</strong> wird aus der Anschrift abgeleitet. Mit <strong>Browse for Replacement</strong> lässt sich der Inhalt aus einer Binärdatei (*.bin) übernehmen, <strong>Save data</strong> speichert ihn in eine Binärdatei.</p></li>
+</ul>
+<p>Im Abschnitt <strong>Credentials</strong> lassen sich PIN, CAN und PUK sowie die Fehlbedienungszähler ändern. Ist <strong>T-PIN</strong> angehakt, handelt es sich um eine fünfstellige Transport-PIN.</p>
+</section>
+<section id="prufung-der-eingaben">
+<h3>Prüfung der Eingaben<a class="headerlink" href="#prufung-der-eingaben" title="Link to this heading"></a></h3>
+<p>PersoSim unterstützt den Anwender bei der Eingabe, indem es auf fehlerhafte Eingaben aufmerksam macht (siehe <a class="reference internal" href="#fig-invalid-input"><span class="std std-numref">Abb. 14</span></a>). So weist PersoSim beispielsweise darauf hin, sobald der Anwender ein falsches Format des Gültigkeitsdatums oder Ländercodes eingibt. Ein fehlerhaftes Feld wird bereits während der Eingabe markiert, und darunter erscheint eine Meldung:</p>
+<ul class="simple">
+<li><p><strong>Rot (Fehler):</strong> Der Wert ist ungültig. Beim Speichern wird der vorherige Wert beibehalten.</p></li>
+<li><p><strong>Gelb (Warnung):</strong> Der Wert ist ungewöhnlich, wird aber wie eingegeben gespeichert.</p></li>
+</ul>
+<p>Geprüft werden u. a. Formate (z. B. Datumsangaben, Ländercodes, nur Ziffern bei PIN, CAN und PUK), Längen sowie die zulässigen Zeichen gemäß <a class="reference external" href="https://docs.xoev.de/datentyp.schriftzeichen/%C3%BCbersicht">DIN 91379</a>. Namen müssen in Großbuchstaben eingegeben werden.</p>
+<figure class="center-figure align-default" id="fig-invalid-input">
+<a class="reference internal image-reference" href="_images/invalid-input.png"><img alt="Fehlerhafte Eingaben" src="_images/invalid-input.png" width="600" />
+</a>
+<figcaption>
+<p><span class="caption-number">Abb. 14 </span><span class="caption-text">: Markierung fehlerhafter Eingaben</span><a class="headerlink" href="#fig-invalid-input" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+<section id="speichern-eines-profils">
+<h3>Speichern eines Profils<a class="headerlink" href="#speichern-eines-profils" title="Link to this heading"></a></h3>
+<p>Die Schaltfläche <strong>Done</strong> in der Kopfzeile von <strong>Retrieved Data</strong> schließt die Bearbeitung ab. Enthalten Felder fehlerhafte Werte, weist PersoSim vorher darauf hin (siehe <a class="reference internal" href="#fig-invalid-data-dialog"><span class="std std-numref">Abb. 15</span></a>): Gelb markierte Werte werden wie eingegeben gespeichert, rot markierte Felder behalten ihren vorherigen Wert. <strong>Cancel</strong> verwirft die Änderungen.</p>
+<figure class="center-figure align-default" id="fig-invalid-data-dialog">
+<a class="reference internal image-reference" href="_images/invalid-data-dialog.png"><img alt="Hinweis auf fehlerhafte Werte" src="_images/invalid-data-dialog.png" width="400" />
+</a>
+<figcaption>
+<p><span class="caption-number">Abb. 15 </span><span class="caption-text">: Hinweis auf fehlerhafte Werte beim Speichern</span><a class="headerlink" href="#fig-invalid-data-dialog" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+<p>Anschließend fragt PersoSim, ob die geänderten Daten in eine Datei gespeichert werden sollen, und öffnet einen Dateidialog. Als Dateiname wird der bisherige Name vorgeschlagen; vor dem Überschreiben einer Datei fragt PersoSim nach. Nach dem Speichern ist das neue Profil über <strong>Profile from file</strong> ausgewählt und kann direkt simuliert werden. Solange ungespeicherte Änderungen bestehen, lassen sich weder ein anderes Profil wählen noch die Simulation starten.</p>
+<p>Ein selbst erstelltes Profil lässt sich später jederzeit über <strong>Profile from file</strong> wieder laden; es erscheint außerdem in der <strong>Profile History</strong>.</p>
+</section>
+<section id="expertenmodus">
+<span id="chap-expertmode"></span><h3>Expertenmodus<a class="headerlink" href="#expertenmodus" title="Link to this heading"></a></h3>
+<p>Weitere Funktionen stehen zur Verfügung, wenn in der Kopfzeile von <strong>Retrieved Data</strong> der <strong>Expert Mode</strong> angehakt ist (siehe <a class="reference internal" href="#fig-expert-mode"><span class="std std-numref">Abb. 16</span></a>). Solange ungespeicherte Änderungen bestehen, lässt sich der Expertenmodus nicht umschalten.</p>
+<figure class="center-figure align-default" id="fig-expert-mode">
+<a class="reference internal image-reference" href="_images/expert-mode.png"><img alt="Expertenmodus" src="_images/expert-mode.png" width="600" />
+</a>
+<figcaption>
+<p><span class="caption-number">Abb. 16 </span><span class="caption-text">: Profilauswahl im Expertenmodus</span><a class="headerlink" href="#fig-expert-mode" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+<p><strong>Export to JSON:</strong> Diese Schaltfläche exportiert das Profil im JSON-Format, z. B. zur Verwendung im Simulator der AusweisApp (siehe <a class="reference internal" href="#fig-export-json"><span class="std std-numref">Abb. 17</span></a>). Informationen zum JSON-Format gibt es hier: <a class="reference external" href="https://www.ausweisapp.bund.de/sdk/simulator.html#filesystem">AusweisApp-Simulator</a>. Der Export ist nur möglich, solange keine ungespeicherten Änderungen bestehen. Profile im JSON-Format lassen sich in PersoSim nicht laden.</p>
+<figure class="center-figure align-default" id="fig-export-json">
+<a class="reference internal image-reference" href="_images/export-json.png"><img alt="Export eines Profils im JSON-Format" src="_images/export-json.png" width="450" />
+</a>
+<figcaption>
+<p><span class="caption-number">Abb. 17 </span><span class="caption-text">: Export eines Profils im JSON-Format</span><a class="headerlink" href="#fig-export-json" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+<p>Im Expertenmodus kommen außerdem die folgenden Abschnitte hinzu (siehe <a class="reference internal" href="#fig-expert-mode-keys-signature"><span class="std std-numref">Abb. 18</span></a>):</p>
+<ul class="simple">
+<li><p><strong>RI Key Pairs:</strong> die Schlüsselpaare für Restricted Identification (RI), aus denen sich das Pseudonym des Profils ergibt. Über die Schaltflächen oben wird das Schlüsselpaar gewählt, darunter werden öffentlicher und privater Schlüssel angezeigt. <strong>Generate new key material</strong> erzeugt neue Schlüsselpaare, die mit <strong>Done</strong> im Profil gespeichert werden. <strong>Persist for …</strong> legt die Schlüsselpaare für dieses mitgelieferte Profil dauerhaft in der PersoSim-Installation ab. Beim ersten Start erzeugt PersoSim für jedes mitgelieferte Profil eigene RI-Schlüssel, um Konflikte bei der Anmeldung auf Websites zu vermeiden.</p></li>
+<li><p><strong>Signature Settings:</strong> Hier kann der Anwender ein DS-Zertifikat (<strong>DS Cert</strong>, *.der) inkl. DS-Schlüssel (<strong>DS Key</strong>, *.pkcs8) und den Signaturalgorithmus (<strong>DS Algo</strong>: SHA256withECDSA, SHA384withECDSA oder SHA512withECDSA) eintragen, um das Profil zu signieren. Unter <strong>Data Groups to be updated</strong> wird gewählt, welche der Dateien EF.CardAccess, EF.CardSecurity und EF.ChipSecurity neu erstellt werden. Diese personalausweisspezifischen Dateien enthalten die Standardparameter für Kryptografie und Protokolle, die durch die <a class="reference external" href="https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/Technische-Richtlinien/TR-nach-Thema-sortiert/tr03110/TR-03110_node.html">BSI TR-03110</a> und <a class="reference external" href="https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/Technische-Richtlinien/TR-nach-Thema-sortiert/tr03127/TR-03127_node.html">BSI TR-03127</a> für den deutschen Personalausweis vorgegeben werden. <strong>Update signed files</strong> erstellt und signiert die gewählten Dateien neu; gespeichert wird das Profil anschließend mit <strong>Done</strong>. Das Speichern allein signiert ein Profil nicht neu.</p></li>
+<li><p><strong>Trust Point:</strong> der Trust Anchor (CVCA-Zertifikat) für die Terminal Authentication. <strong>Current trust anchor</strong> zeigt den aktuell hinterlegten Trust Anchor. Unter <strong>Available trust anchors</strong> lässt sich ein anderer auswählen, <strong>Import…</strong> importiert ein Zertifikat aus einer Datei (*.cvcert), und <strong>Save current…</strong> speichert den aktuellen Trust Anchor in eine Datei. Hintergründe zu Trust Points beschreibt das Kapitel <a class="reference internal" href="manual/TrustPoints.html"><span class="std std-doc">Trust Point für Terminal Authentication</span></a>.</p></li>
+</ul>
+<figure class="center-figure align-default" id="fig-expert-mode-keys-signature">
+<a class="reference internal image-reference" href="_images/expert-mode-keys-signature.png"><img alt="RI-Schlüssel, Signatur-Einstellungen und Trust Point" src="_images/expert-mode-keys-signature.png" width="600" />
+</a>
+<figcaption>
+<p><span class="caption-number">Abb. 18 </span><span class="caption-text">: Expertenmodus mit allen Abschnitten: eID, Credentials, RI Key Pairs, Signature Settings und Trust Point</span><a class="headerlink" href="#fig-expert-mode-keys-signature" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="Using.html" class="btn btn-neutral float-left" title="PersoSim Simulator" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Zurück</a>
+        <a href="TechnicalDetailsManual.html" class="btn btn-neutral float-right" title="Technische Details" accesskey="n" rel="next">Weiter <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p></p>
+  </div>
+
+  Erstellt mit <a href="https://www.sphinx-doc.org/">Sphinx</a> mit einem
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    bereitgestellt von <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

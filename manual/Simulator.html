@@ -1,0 +1,235 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="de" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simulator &mdash; Dokumentation PersoSim 1.8.0</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+      <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=3cd5b4a7" />
+
+  
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=c861b278"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+      <script src="../_static/copybutton.js?v=f281be69"></script>
+      <script src="../_static/translations.js?v=9bf55d28"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Stichwortverzeichnis" href="../genindex.html" />
+    <link rel="search" title="Suche" href="../search.html" />
+    <link rel="next" title="PersoSim Controller" href="Controller.html" />
+    <link rel="prev" title="Technische Details" href="../TechnicalDetailsManual.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+  <a href="../index.html" class="icon icon-home"> PersoSim</a>
+  <div class="persosim-version">Version 1.8.0</div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Dokumentation durchsuchen" aria-label="Dokumentation durchsuchen" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../Intro.html">Einführung</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../Intro.html#zielgruppe">Zielgruppe</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Intro.html#sponsor-und-zertifizierung">Sponsor und Zertifizierung</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../News.html">Neuigkeiten</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../News.html#android-smart-card-emulator-version-4-0">Android Smart Card Emulator Version 4.0</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../News.html#persosim-1-8-mit-neuer-oberflache-und-integriertem-editor">PersoSim 1.8 mit neuer Oberfläche und integriertem Editor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../News.html#persosim-1-6-veroffentlicht-mit-anbindung-an-comprion-cl-verify">PersoSim 1.6 veröffentlicht mit Anbindung an Comprion CL Verify</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../News.html#experimentelle-version-veroffentlicht-fur-chameleon-mini">Experimentelle Version veröffentlicht für Chameleon Mini</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../News.html#persosim-version-1-4-veroffentlicht-mit-remote-schnittstelle-und-verbessertem-logging">PersoSim Version 1.4 veröffentlicht mit Remote-Schnittstelle und verbessertem Logging</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../News.html#persosim-version-1-2-veroffentlicht">PersoSim Version 1.2 veröffentlicht</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../News.html#windows-treiber-jetzt-signiert">Windows-Treiber jetzt signiert</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../News.html#persosim-version-1-1-veroffentlicht">PersoSim Version 1.1 veröffentlicht</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../News.html#persosim-fur-macos-veroffentlicht">PersoSim für macOS veröffentlicht</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../News.html#persosim-version-1-0-0-veroffentlicht">PersoSim Version 1.0.0 veröffentlicht</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../News.html#persosim-prasentation-im-rahmen-der-dif-ag-eid">PersoSim-Präsentation im Rahmen der DIF AG eID</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../News.html#weiterentwicklung-von-persosim-gestartet">Weiterentwicklung von PersoSim gestartet</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../News.html#persosim-0-18-3-veroffentlicht">PersoSim 0.18.3 veröffentlicht</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../News.html#persosim-jetzt-auch-auf-der-bsi-website">PersoSim jetzt auch auf der BSI-Website</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../News.html#persosim-0-17-2-veroffentlicht">PersoSim 0.17.2 veröffentlicht</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../News.html#secuview-berichtet-uber-persosim">secuview berichtet über PersoSim</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../Using.html">PersoSim Simulator</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../Using.html#benutzeroberflache">Benutzeroberfläche</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Using.html#auswahl-eines-profils">Auswahl eines Profils</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Using.html#auswahl-der-technologie">Auswahl der Technologie</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Using.html#smartphone-als-kartenleser">Smartphone als Kartenleser</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Using.html#simulation">Simulation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Using.html#logging-fenster">Logging-Fenster</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../Profiles.html">Profile und Profilbearbeitung</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../Profiles.html#standardprofile">Standardprofile</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../Profiles.html#ubersicht-der-musterkarten-npa">Übersicht der Musterkarten (nPA)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Profiles.html#ubersicht-der-musterkarten-eat">Übersicht der Musterkarten (eAT)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Profiles.html#ubersicht-der-musterkarten-unionsburgerkarte">Übersicht der Musterkarten (Unionsbürgerkarte)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Profiles.html#sonderprofile">Sonderprofile</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../Profiles.html#profile-bearbeiten">Profile bearbeiten</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../Profiles.html#daten-bearbeiten">Daten bearbeiten</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Profiles.html#prufung-der-eingaben">Prüfung der Eingaben</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Profiles.html#speichern-eines-profils">Speichern eines Profils</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Profiles.html#expertenmodus">Expertenmodus</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1 current"><a class="reference internal" href="../TechnicalDetailsManual.html">Technische Details</a><ul class="current">
+<li class="toctree-l2 current"><a class="current reference internal" href="#">Simulator</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Controller.html">PersoSim Controller</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Technik.html">Technik</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="Technik.html#einfuhrung">Einführung</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Technik.html#varianten-des-personalausweises">Varianten des Personalausweises</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Technik.html#open-source-projekte-im-kontext-des-personalausweises">Open-Source-Projekte im Kontext des Personalausweises</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="TrustPoints.html">Trust Point für Terminal Authentication</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="TrustPoints.html#anpassungen-von-ta-trust-points-innerhalb-einer-bestehenden-personalisierung">Anpassungen von TA Trust Points innerhalb einer bestehenden Personalisierung</a></li>
+<li class="toctree-l3"><a class="reference internal" href="TrustPoints.html#andern-eines-bestehenden-trust-points">Ändern eines bestehenden Trust Points</a></li>
+<li class="toctree-l3"><a class="reference internal" href="TrustPoints.html#hinzufugen-eines-weiteren-trust-points-zu-einem-bestehenden-trust-anchor">Hinzufügen eines weiteren Trust Points zu einem bestehenden Trust Anchor</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../Installation.html">Installation</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../Installation.html#systemvoraussetzungen">Systemvoraussetzungen</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Installation.html#installationsanleitung">Installationsanleitung</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../Installation.html#installation-des-persosim-simulators">Installation des PersoSim-Simulators</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Installation.html#installation-des-treibers">Installation des Treibers</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../Installation.html#windows">Windows</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../Installation.html#linux">Linux</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../Installation.html#macos">macOS</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../Installation.html#start-anleitung">Start-Anleitung</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../Installation.html#simulator">Simulator</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Installation.html#android-optional">Android (optional)</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../FAQ.html">Häufig gestellte Fragen (FAQs)</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../FAQ.html#community">Community</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../FAQ.html#wie-kann-ich-mich-als-entwickler-an-der-persosim-community-beteiligen">Wie kann ich mich als Entwickler an der PersoSim-Community beteiligen?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../FAQ.html#wo-findet-man-den-quellcode-zum-simulator-persosim">Wo findet man den Quellcode zum Simulator PersoSim?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../FAQ.html#gibt-es-trainings-im-kontext-persosim">Gibt es Trainings im Kontext PersoSim?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../FAQ.html#gibt-es-veroffentlichungen-zum-thema-persosim">Gibt es Veröffentlichungen zum Thema PersoSim?</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../FAQ.html#einsatz-des-simulators">Einsatz des Simulators</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../FAQ.html#welche-betriebssysteme-werden-unterstutzt">Welche Betriebssysteme werden unterstützt?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../FAQ.html#wie-lauten-die-pin-und-die-can-fur-die-verwendeten-profile">Wie lauten die PIN und die CAN für die verwendeten Profile?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../FAQ.html#wird-fur-den-simulator-spezielle-hardware-benotigt">Wird für den Simulator spezielle Hardware benötigt?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../FAQ.html#welche-zertifikate-werden-fur-die-mitgelieferten-profile-verwendet-und-wo-findet-man-diese">Welche Zertifikate werden für die mitgelieferten Profile verwendet und wo findet man diese?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../FAQ.html#wie-kann-man-eigene-profile-erstellen">Wie kann man eigene Profile erstellen?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../FAQ.html#wie-kann-man-die-selbstauskunft-in-der-ausweisapp-mit-persosim-verwenden">Wie kann man die Selbstauskunft in der AusweisApp mit PersoSim verwenden?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../FAQ.html#warum-lasst-sich-der-treiber-unter-windows-nicht-mehr-installieren">Warum lässt sich der Treiber unter Windows nicht mehr installieren?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../FAQ.html#wie-kann-man-das-pseudonym-fur-ein-profil-andern">Wie kann man das Pseudonym für ein Profil ändern?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../FAQ.html#warum-wird-unter-macos-angezeigt-dass-die-persosim-datei-defekt-sei">Warum wird unter macOS angezeigt, dass die PersoSim-Datei defekt sei?</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../Publication.html">Publikationen</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">PersoSim</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="../TechnicalDetailsManual.html">Technische Details</a></li>
+      <li class="breadcrumb-item active">Simulator</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/manual/Simulator.md.txt" rel="nofollow"> Quelltext anzeigen</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="simulator">
+<h1>Simulator<a class="headerlink" href="#simulator" title="Link to this heading"></a></h1>
+<p>Im Rahmen der Entwicklung des Testwerkzeugs <a class="reference external" href="https://www.secunet.com/loesungen/globaltester">GlobalTester</a> existiert bereits ein Simulator für elektronische Reisepässe (ePassport) bzw. den neuen elektronischen Personalausweis (nPA). Dieser Simulator wird bereits als kommerzielle Version für Konformitätstests gemäß der <a class="reference external" href="https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/Technische-Richtlinien/TR-nach-Thema-sortiert/tr03105/TR-03105_node.html">BSI TR-03105</a> erfolgreich eingesetzt. Die kommerzielle Version nutzt dabei ebenfalls nur kommerziell verfügbare Hardware, die die Kommunikation zwischen dem Kartenleser und dem Software-Simulator übernimmt. Die Hardware (Comprion CL Verify A) handelt dabei die Parameter für die Kommunikation aus und stellt dem Simulator die APDU zur Verfügung. Der Simulator wiederum berechnet die Antworten und sendet diese über die Hardware zurück an den Kartenleser. Die Abbildung zeigt diese Art der Kommunikation in Anlehnung an das <a class="reference external" href="https://www.iso.org/standard/20269.html">ISO/OSI-Schichtenmodell</a> (siehe <a class="reference internal" href="#fig-schichtenmodell"><span class="std std-numref">Abb. 19</span></a>).</p>
+<figure class="center-figure align-default" id="fig-schichtenmodell">
+<a class="reference internal image-reference" href="../_images/simulator_ISO_Layer.png"><img alt="Header" src="../_images/simulator_ISO_Layer.png" width="500" />
+</a>
+<figcaption>
+<p><span class="caption-number">Abb. 19 </span><span class="caption-text">: Kommunikation des Simulators veranschaulicht am Schichtenmodell ISO/OSI</span><a class="headerlink" href="#fig-schichtenmodell" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+<p>Da für ein Open-Source-Projekt wie PersoSim die Hardware aufgrund der hohen Kosten nur schwer verfügbar ist, gibt es hier eine Alternative. Statt physischer Hardware wird hier ein virtueller Kartenleser genutzt, der sich wie ein ganz normaler Kartenleser in bestehende Anwendungen integrieren lässt und der die Kommunikation mit dem Simulator übernimmt. In obiger Abbildung ist diese Art der Kommunikation ebenfalls abgebildet. Zusätzlich unterstützt PersoSim auch den Android Smart Card Emulator aus dem vsmartcard-Projekt (eine Emulation einer Smartcard auf einem Android-Smartphone).</p>
+<p>Die folgende Grafik ordnet den Simulator aus dem Projekt PersoSim in den Kontext des deutschen Personalausweises und der eID-Clients sowie der eID-Server ein (siehe <a class="reference internal" href="#fig-architecture"><span class="std std-numref">Abb. 20</span></a>).</p>
+<figure class="center-figure align-default" id="fig-architecture">
+<a class="reference internal image-reference" href="../_images/persoSim_Grafik_DE.jpg"><img alt="Header" src="../_images/persoSim_Grafik_DE.jpg" width="700" />
+</a>
+<figcaption>
+<p><span class="caption-number">Abb. 20 </span><span class="caption-text">: Zusammenspiel der Komponenten</span><a class="headerlink" href="#fig-architecture" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="../TechnicalDetailsManual.html" class="btn btn-neutral float-left" title="Technische Details" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Zurück</a>
+        <a href="Controller.html" class="btn btn-neutral float-right" title="PersoSim Controller" accesskey="n" rel="next">Weiter <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p></p>
+  </div>
+
+  Erstellt mit <a href="https://www.sphinx-doc.org/">Sphinx</a> mit einem
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    bereitgestellt von <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

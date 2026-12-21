@@ -1,0 +1,375 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="de" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neuigkeiten &mdash; Dokumentation PersoSim 1.8.0</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+      <link rel="stylesheet" type="text/css" href="_static/custom.css?v=3cd5b4a7" />
+
+  
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=c861b278"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+      <script src="_static/copybutton.js?v=f281be69"></script>
+      <script src="_static/translations.js?v=9bf55d28"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Stichwortverzeichnis" href="genindex.html" />
+    <link rel="search" title="Suche" href="search.html" />
+    <link rel="next" title="PersoSim Simulator" href="Using.html" />
+    <link rel="prev" title="Einführung" href="Intro.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+  <a href="index.html" class="icon icon-home"> PersoSim</a>
+  <div class="persosim-version">Version 1.8.0</div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Dokumentation durchsuchen" aria-label="Dokumentation durchsuchen" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="Intro.html">Einführung</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="Intro.html#zielgruppe">Zielgruppe</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Intro.html#sponsor-und-zertifizierung">Sponsor und Zertifizierung</a></li>
+</ul>
+</li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Neuigkeiten</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#android-smart-card-emulator-version-4-0">Android Smart Card Emulator Version 4.0</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#persosim-1-8-mit-neuer-oberflache-und-integriertem-editor">PersoSim 1.8 mit neuer Oberfläche und integriertem Editor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#persosim-1-6-veroffentlicht-mit-anbindung-an-comprion-cl-verify">PersoSim 1.6 veröffentlicht mit Anbindung an Comprion CL Verify</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#experimentelle-version-veroffentlicht-fur-chameleon-mini">Experimentelle Version veröffentlicht für Chameleon Mini</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#persosim-version-1-4-veroffentlicht-mit-remote-schnittstelle-und-verbessertem-logging">PersoSim Version 1.4 veröffentlicht mit Remote-Schnittstelle und verbessertem Logging</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#persosim-version-1-2-veroffentlicht">PersoSim Version 1.2 veröffentlicht</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#windows-treiber-jetzt-signiert">Windows-Treiber jetzt signiert</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#persosim-version-1-1-veroffentlicht">PersoSim Version 1.1 veröffentlicht</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#persosim-fur-macos-veroffentlicht">PersoSim für macOS veröffentlicht</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#persosim-version-1-0-0-veroffentlicht">PersoSim Version 1.0.0 veröffentlicht</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#persosim-prasentation-im-rahmen-der-dif-ag-eid">PersoSim-Präsentation im Rahmen der DIF AG eID</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#weiterentwicklung-von-persosim-gestartet">Weiterentwicklung von PersoSim gestartet</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#persosim-0-18-3-veroffentlicht">PersoSim 0.18.3 veröffentlicht</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#persosim-jetzt-auch-auf-der-bsi-website">PersoSim jetzt auch auf der BSI-Website</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#persosim-0-17-2-veroffentlicht">PersoSim 0.17.2 veröffentlicht</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#secuview-berichtet-uber-persosim">secuview berichtet über PersoSim</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="Using.html">PersoSim Simulator</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="Using.html#benutzeroberflache">Benutzeroberfläche</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Using.html#auswahl-eines-profils">Auswahl eines Profils</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Using.html#auswahl-der-technologie">Auswahl der Technologie</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Using.html#smartphone-als-kartenleser">Smartphone als Kartenleser</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Using.html#simulation">Simulation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Using.html#logging-fenster">Logging-Fenster</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="Profiles.html">Profile und Profilbearbeitung</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="Profiles.html#standardprofile">Standardprofile</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="Profiles.html#ubersicht-der-musterkarten-npa">Übersicht der Musterkarten (nPA)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Profiles.html#ubersicht-der-musterkarten-eat">Übersicht der Musterkarten (eAT)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Profiles.html#ubersicht-der-musterkarten-unionsburgerkarte">Übersicht der Musterkarten (Unionsbürgerkarte)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Profiles.html#sonderprofile">Sonderprofile</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="Profiles.html#profile-bearbeiten">Profile bearbeiten</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="Profiles.html#daten-bearbeiten">Daten bearbeiten</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Profiles.html#prufung-der-eingaben">Prüfung der Eingaben</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Profiles.html#speichern-eines-profils">Speichern eines Profils</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Profiles.html#expertenmodus">Expertenmodus</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="TechnicalDetailsManual.html">Technische Details</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="manual/Simulator.html">Simulator</a></li>
+<li class="toctree-l2"><a class="reference internal" href="manual/Controller.html">PersoSim Controller</a></li>
+<li class="toctree-l2"><a class="reference internal" href="manual/Technik.html">Technik</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="manual/Technik.html#einfuhrung">Einführung</a></li>
+<li class="toctree-l3"><a class="reference internal" href="manual/Technik.html#varianten-des-personalausweises">Varianten des Personalausweises</a></li>
+<li class="toctree-l3"><a class="reference internal" href="manual/Technik.html#open-source-projekte-im-kontext-des-personalausweises">Open-Source-Projekte im Kontext des Personalausweises</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="manual/TrustPoints.html">Trust Point für Terminal Authentication</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="manual/TrustPoints.html#anpassungen-von-ta-trust-points-innerhalb-einer-bestehenden-personalisierung">Anpassungen von TA Trust Points innerhalb einer bestehenden Personalisierung</a></li>
+<li class="toctree-l3"><a class="reference internal" href="manual/TrustPoints.html#andern-eines-bestehenden-trust-points">Ändern eines bestehenden Trust Points</a></li>
+<li class="toctree-l3"><a class="reference internal" href="manual/TrustPoints.html#hinzufugen-eines-weiteren-trust-points-zu-einem-bestehenden-trust-anchor">Hinzufügen eines weiteren Trust Points zu einem bestehenden Trust Anchor</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="Installation.html">Installation</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="Installation.html#systemvoraussetzungen">Systemvoraussetzungen</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Installation.html#installationsanleitung">Installationsanleitung</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="Installation.html#installation-des-persosim-simulators">Installation des PersoSim-Simulators</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Installation.html#installation-des-treibers">Installation des Treibers</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="Installation.html#windows">Windows</a></li>
+<li class="toctree-l4"><a class="reference internal" href="Installation.html#linux">Linux</a></li>
+<li class="toctree-l4"><a class="reference internal" href="Installation.html#macos">macOS</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="Installation.html#start-anleitung">Start-Anleitung</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="Installation.html#simulator">Simulator</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Installation.html#android-optional">Android (optional)</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="FAQ.html">Häufig gestellte Fragen (FAQs)</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="FAQ.html#community">Community</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="FAQ.html#wie-kann-ich-mich-als-entwickler-an-der-persosim-community-beteiligen">Wie kann ich mich als Entwickler an der PersoSim-Community beteiligen?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="FAQ.html#wo-findet-man-den-quellcode-zum-simulator-persosim">Wo findet man den Quellcode zum Simulator PersoSim?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="FAQ.html#gibt-es-trainings-im-kontext-persosim">Gibt es Trainings im Kontext PersoSim?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="FAQ.html#gibt-es-veroffentlichungen-zum-thema-persosim">Gibt es Veröffentlichungen zum Thema PersoSim?</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="FAQ.html#einsatz-des-simulators">Einsatz des Simulators</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="FAQ.html#welche-betriebssysteme-werden-unterstutzt">Welche Betriebssysteme werden unterstützt?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="FAQ.html#wie-lauten-die-pin-und-die-can-fur-die-verwendeten-profile">Wie lauten die PIN und die CAN für die verwendeten Profile?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="FAQ.html#wird-fur-den-simulator-spezielle-hardware-benotigt">Wird für den Simulator spezielle Hardware benötigt?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="FAQ.html#welche-zertifikate-werden-fur-die-mitgelieferten-profile-verwendet-und-wo-findet-man-diese">Welche Zertifikate werden für die mitgelieferten Profile verwendet und wo findet man diese?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="FAQ.html#wie-kann-man-eigene-profile-erstellen">Wie kann man eigene Profile erstellen?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="FAQ.html#wie-kann-man-die-selbstauskunft-in-der-ausweisapp-mit-persosim-verwenden">Wie kann man die Selbstauskunft in der AusweisApp mit PersoSim verwenden?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="FAQ.html#warum-lasst-sich-der-treiber-unter-windows-nicht-mehr-installieren">Warum lässt sich der Treiber unter Windows nicht mehr installieren?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="FAQ.html#wie-kann-man-das-pseudonym-fur-ein-profil-andern">Wie kann man das Pseudonym für ein Profil ändern?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="FAQ.html#warum-wird-unter-macos-angezeigt-dass-die-persosim-datei-defekt-sei">Warum wird unter macOS angezeigt, dass die PersoSim-Datei defekt sei?</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="Publication.html">Publikationen</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">PersoSim</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Neuigkeiten</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/News.md.txt" rel="nofollow"> Quelltext anzeigen</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="neuigkeiten">
+<h1>Neuigkeiten<a class="headerlink" href="#neuigkeiten" title="Link to this heading"></a></h1>
+<p>Die folgenden Neuigkeiten sind chronologisch sortiert und die neuesten Einträge stehen oben.</p>
+<section id="android-smart-card-emulator-version-4-0">
+<h2>Android Smart Card Emulator Version 4.0<a class="headerlink" href="#android-smart-card-emulator-version-4-0" title="Link to this heading"></a></h2>
+<div class="admonition hint">
+<p class="admonition-title">Hinweis</p>
+<p>Die mit PersoSim kompatible Version 4.0 der App <a class="reference external" href="https://github.com/frankmorgner/vsmartcard">„Smart Card Emulator“</a> ist jetzt direkt über den <a class="reference external" href="https://f-droid.org/de/packages/com.vsmartcard.acardemulator">F-Droid Store</a> verfügbar. Damit ist eine manuelle Installation nicht mehr länger notwendig. Mithilfe der App kann ein Android Smartphone über seine NFC-Schnittstelle in Verbindung mit der PersoSim-Schnittstelle VSmartCard eine eID-Karte simulieren. Wir möchten uns für diese Veröffentlichung bei Frank Morgner, dem Entwickler des Projekts VSmartCard, bedanken.</p>
+</div>
+</section>
+<section id="persosim-1-8-mit-neuer-oberflache-und-integriertem-editor">
+<h2>PersoSim 1.8 mit neuer Oberfläche und integriertem Editor<a class="headerlink" href="#persosim-1-8-mit-neuer-oberflache-und-integriertem-editor" title="Link to this heading"></a></h2>
+<div class="admonition hint">
+<p class="admonition-title">Hinweis</p>
+<p>Mit Version 1.8 erhält PersoSim eine neu gestaltete Oberfläche, die in drei Schritten durch die Simulation führt: Profilauswahl, Technologieauswahl und Simulation. Die wichtigsten Änderungen:</p>
+<ul class="simple">
+<li><p>Integrierter Editor: Der bisher separate PersoSim Editor ist in PersoSim aufgegangen. Profile lassen sich direkt in der Profilauswahl bearbeiten, prüfen und speichern. RI-Schlüssel, Signatur-Einstellungen, Trust Points und der JSON-Export stehen im Expertenmodus zur Verfügung.</p></li>
+<li><p>Neue Profile: Profile für den elektronischen Aufenthaltstitel (eAT) mit den Datengruppen DG19 und DG20, zwei Profile mit dem vollständigen zulässigen Zeichensatz sowie Sonderprofile für Protokoll- und Datengruppen-Sonderfälle.</p></li>
+<li><p>Prüfung der Technologie: Für jede Technologie prüft PersoSim vor dem Start, ob die Voraussetzungen erfüllt sind, und zeigt das Ergebnis direkt an.</p></li>
+<li><p>Passworteingabe: Beim Standardleser werden PIN, CAN und PUK direkt in PersoSim eingegeben, auf Wunsch auch automatisch.</p></li>
+<li><p>Helles und dunkles Farbschema nach der Einstellung des Betriebssystems.</p></li>
+</ul>
+<p>Die Beschreibung der neuen Oberfläche findet sich im Kapitel <a class="reference internal" href="Using.html"><span class="std std-doc">PersoSim Simulator</span></a>.</p>
+</div>
+<hr style="height: 2px; background: #00509B;">
+</section>
+<section id="persosim-1-6-veroffentlicht-mit-anbindung-an-comprion-cl-verify">
+<h2>PersoSim 1.6 veröffentlicht mit Anbindung an Comprion CL Verify<a class="headerlink" href="#persosim-1-6-veroffentlicht-mit-anbindung-an-comprion-cl-verify" title="Link to this heading"></a></h2>
+<div class="admonition hint">
+<p class="admonition-title">Hinweis</p>
+<p>In diesem Release wurde als Hardware zur Kommunikation zwischen Simulator und Kartenleser der <a class="reference external" href="https://www.comprion.com/products-solutions/products-solutions-a-z/cl-verify-a/">Comprion CL Verify</a> integriert. Dieses Gerät übernimmt die Kommunikation auf den unteren Layern und übersetzt die empfangenen Signale in eine APDU, die an PersoSim weitergeleitet wird. Dieser bearbeitet die APDU und schickt das Ergebnis zurück an den CL Verify, welcher es als R-APDU zurück an den Kartenleser gibt.</p>
+<p>Organisationen und Firmen, die bereits im Besitz eines CL Verify sind, können diesen mit Release 1.6 nun auch in Kombination mit PersoSim einsetzen.</p>
+</div>
+<hr style="height: 2px; background: #00509B;">
+</section>
+<section id="experimentelle-version-veroffentlicht-fur-chameleon-mini">
+<h2>Experimentelle Version veröffentlicht für Chameleon Mini<a class="headerlink" href="#experimentelle-version-veroffentlicht-fur-chameleon-mini" title="Link to this heading"></a></h2>
+<div class="admonition hint">
+<p class="admonition-title">Hinweis</p>
+<p>Zur Integration eines Chameleon Mini gibt es nun eine experimentelle Version 1.5.5 von PersoSim. Da die benötigten Protokolle, was Feldstärke, Timing usw. angeht, zu anspruchsvoll für den Chameleon Mini sind, steht diese Version nicht als offizielles Release zur Verfügung. Stattdessen kann sie zu Testzwecken und als Basis für weitere Entwicklungen genutzt werden. Detailliertere Infos zur Nutzung gibt es hier: <a class="reference external" href="https://persosim.github.io/chameleon_mini.html">PersoSim und Chameleon Mini</a>.</p>
+</div>
+<hr style="height: 2px; background: #00509B;">
+</section>
+<section id="persosim-version-1-4-veroffentlicht-mit-remote-schnittstelle-und-verbessertem-logging">
+<h2>PersoSim Version 1.4 veröffentlicht mit Remote-Schnittstelle und verbessertem Logging<a class="headerlink" href="#persosim-version-1-4-veroffentlicht-mit-remote-schnittstelle-und-verbessertem-logging" title="Link to this heading"></a></h2>
+<div class="admonition hint">
+<p class="admonition-title">Hinweis</p>
+<p>Die neue Version 1.4 des Personalausweis-Simulators liefert die folgenden Features:</p>
+<ul class="simple">
+<li><p>Terminal-Schnittstelle: Zur einfacheren Ansteuerung von PersoSim ist nun eine Remote-Schnittstelle integriert, über die sich PersoSim fernsteuern lässt. Diese Schnittstelle soll den Einsatz für Continuous Integration (CI) erleichtern. Die unterstützten Kommandos werden im aktualisierten Anwenderhandbuch beschrieben.</p></li>
+<li><p>Remote-IFD-Schnittstelle: Der Kopplungscode kann weiterhin zufällig generiert bzw. frei gewählt werden. Allerdings ist der Kopplungscode von nun an beim Start auf ‚1234‘ eingestellt, was die Kopplung im Testkontext vereinfachen soll.</p></li>
+<li><p>Logging: Das Logging in PersoSim wurde grundlegend überarbeitet, sodass der Anwender nun viele Möglichkeiten hat, das Logging für seine Bedürfnisse anzupassen. Nähere Infos dazu finden sich ebenfalls im aktualisierten Anwenderhandbuch.</p></li>
+</ul>
+<p>Wer sich wundert, wo die Version 1.3 geblieben ist: Die Versionsnummerierung wurde umgestellt, sodass gerade Versionsnummern (minor) nun immer die aktuellen Releases kenntlich machen. Ungerade Nummern stehen für Zwischenversionen, die bei Bedarf für Testzwecke bereitgestellt werden.</p>
+</div>
+<hr style="height: 2px; background: #00509B;">
+</section>
+<section id="persosim-version-1-2-veroffentlicht">
+<h2>PersoSim Version 1.2 veröffentlicht<a class="headerlink" href="#persosim-version-1-2-veroffentlicht" title="Link to this heading"></a></h2>
+<div class="admonition hint">
+<p class="admonition-title">Hinweis</p>
+<p>Die Version 1.2 des Personalausweis-Simulators bringt gleich mehrere neue Funktionen:</p>
+<ul class="simple">
+<li><p>Android: Neue Anbindung des Android Smart Card Emulators aus dem vsmartcard-Projekt an PersoSim. Der Android Smart Card Emulator kann genutzt werden, um PersoSim mithilfe eines Android-Geräts mit NFC und eines RFID-Kartenlesers anzusprechen. Der Emulator kann über F-Droid auf dem Android-Smartphone installiert werden, siehe <a class="reference external" href="https://f-droid.org/de/packages/com.vsmartcard.acardemulator/">https://f-droid.org/de/packages/com.vsmartcard.acardemulator/</a>. Beide Geräte (PersoSim und Android) müssen sich per Netzwerk erreichen können und die korrekte IP-Adresse und der Port müssen im Android Smart Card Emulator eingetragen werden. PersoSim stellt QR-Codes zur Verfügung, die in den Einstellungen der App gescannt werden können, um die entsprechenden Werte zu setzen.</p></li>
+<li><p>Simulator: Zusätzliche Unterstützung des Protokolls CAv3. Mit dem Protokoll Chip Authentication in Version 3 (CAv3) sind die Protokolle in PersoSim nun vollständig. CAv3 ist eine Alternative zu CAv2 und Restricted Identification (RI) und bietet neben der starken expliziten Authentifizierung des Ausweises und der bereitgestellten sektorspezifischen Kennungen gegenüber dem Terminal u. a. auch die Sicherstellung der Pseudonymität des Ausweises ohne die Notwendigkeit, dieselben Schlüssel auf mehreren Chips zu verwenden. Hinweis: Im Zusammenhang mit der Umsetzung von CAv3 wurde die Profilstruktur erweitert. Aus diesem Grund benötigt der aktuelle Simulator auch Profile, die mit dem aktuellen Editor erstellt werden. Es ist keine Abwärtskompatibilität gewährleistet. Die mitgelieferten Profile sind davon selbstverständlich nicht betroffen.</p></li>
+<li><p>Simulator: Unterstützung des COMPARE-Kommandos. Mit diesem Kommando lassen sich Daten auf unterschiedliche Weise vergleichen. Das Kommando ist so implementiert, dass der Mechanismus wie beim Personalausweis die Verifikation der Datengruppen DG3 (Geburtsdatum), DG8 (Ablaufdatum) und DG18 (CommunityID) unterstützt.</p></li>
+<li><p>Simulator: Unterstützung des ENVELOPE-Kommandos. Dieser Mechanismus kann als eine Alternative für Devices genutzt werden, die kein Extended Length unterstützen. Die einzelnen Kommandos zwischen Simulator und Terminal (und umgekehrt) werden dazu in kleinere Pakete verpackt und übertragen. Darüber hinaus wurden die Profile aktualisiert und neu signiert. Profile für die Smart-eID wurden aus dem Simulator entfernt, da sie nicht mehr benötigt werden.</p></li>
+</ul>
+<p>Ausblick: Auch die nächste PersoSim-Version wird wieder neue Features beinhalten. Die zukünftige Version 1.4 bringt ein überarbeitetes Logging, eine Schnittstelle zur Fernsteuerung des Simulators und eine Vereinfachung beim Remote-IFD-Interface.</p>
+</div>
+<hr style="height: 2px; background: #00509B;">
+</section>
+<section id="windows-treiber-jetzt-signiert">
+<h2>Windows-Treiber jetzt signiert<a class="headerlink" href="#windows-treiber-jetzt-signiert" title="Link to this heading"></a></h2>
+<div class="admonition hint">
+<p class="admonition-title">Hinweis</p>
+<p>Ab sofort steht endlich auch ein signierter Windows-Treiber zur Verfügung. Das Installationspaket liegt hier: <a class="reference external" href="https://persosim.github.io/software/PersoSim_Win_Driver_x64.zip">PersoSim_Win_Driver_x64.zip</a>.
+Für die Installation des Windows-Treibers sind weiterhin Admin-Rechte notwendig. Dank gilt an dieser Stelle der Firma adesso, die den Treiber im Rahmen des Fidelio-Projekts signiert hat.</p>
+<p>Ältere News befinden sich im <a class="reference external" href="https://persosim.github.io/news_archive.html">Archiv</a>.</p>
+</div>
+</section>
+<section id="persosim-version-1-1-veroffentlicht">
+<h2>PersoSim Version 1.1 veröffentlicht<a class="headerlink" href="#persosim-version-1-1-veroffentlicht" title="Link to this heading"></a></h2>
+<div class="admonition hint">
+<p class="admonition-title">Hinweis</p>
+<p>Zum Ende des Jahres ist nun die Version 1.1 von PersoSim erschienen. In diesem Release gibt es zwei Änderungen:</p>
+<ul class="simple">
+<li><p>Der Editor ermöglicht es nun dem Anwender, die RI-Schlüssel selbst zu ändern oder neu generieren zu lassen. Darüber hinaus werden jetzt beim ersten Start von PersoSim die RI-Schlüssel für jedes Profil neu ausgewürfelt. Dies dient dazu, Konflikte bei der Anmeldung auf Websites zu vermeiden.</p></li>
+<li><p>Im Editor lassen sich nun Profile im JSON-Format exportieren, sodass die Profile zukünftig im Emulator der AusweisApp verwendet werden können. Informationen zum JSON-Format gibt es hier: <a class="reference external" href="https://www.ausweisapp.bund.de/sdk/simulator.html#filesystem">File system</a>.</p></li>
+</ul>
+</div>
+</section>
+<section id="persosim-fur-macos-veroffentlicht">
+<h2>PersoSim für macOS veröffentlicht<a class="headerlink" href="#persosim-fur-macos-veroffentlicht" title="Link to this heading"></a></h2>
+<div class="admonition hint">
+<p class="admonition-title">Hinweis</p>
+<p>Endlich steht auch wieder eine Version für macOS zur Verfügung. In diesem Zusammenhang wurde das Pairing für Remote-IFD bzw. SaK einheitlich für alle drei Plattformen auf Zertifikats-Fingerprints umgestellt. Zusätzlich wurden die Sourcen für den virtuellen Kartenleser an das aktuelle macOS angepasst. Die Links zum Download der Version 1.0.1 finden sich im Kapitel <a class="reference internal" href="Installation.html"><span class="std std-doc">Installation</span></a> oder hier <a class="reference external" href="https://github.com/PersoSim/PersoSim/releases/tag/1.0.1">Release 1.0.1</a>.</p>
+</div>
+</section>
+<section id="persosim-version-1-0-0-veroffentlicht">
+<h2>PersoSim Version 1.0.0 veröffentlicht<a class="headerlink" href="#persosim-version-1-0-0-veroffentlicht" title="Link to this heading"></a></h2>
+<div class="admonition hint">
+<p class="admonition-title">Hinweis</p>
+<p>Version 1.0.0 des PersoSim-Simulators und des -Editors ist veröffentlicht. Zum Download stehen Versionen für Windows und Linux zur Verfügung. Die macOS-Version folgt demnächst. Die maßgeblichen Änderungen betreffen den Unterbau, sodass sich neue Änderungen zukünftig einfacher implementieren lassen. Dabei geht es um die folgenden Änderungen:</p>
+<ul class="simple">
+<li><p>PersoSim und der dazugehörige Editor basieren nun auf Java 17 bzw. 21 sowie auf Eclipse 2024/3</p></li>
+<li><p>Der Editor signiert nun die Personalisierungsdaten mit ECDSA-256, ECDSA-384 oder ECDSA-512</p></li>
+<li><p>Die Profile (nPA und UB) wurden aktualisiert und neu signiert</p></li>
+<li><p>Im Logging des Simulators werden nun auch Systeminformationen protokolliert</p></li>
+</ul>
+</div>
+</section>
+<section id="persosim-prasentation-im-rahmen-der-dif-ag-eid">
+<h2>PersoSim-Präsentation im Rahmen der DIF AG eID<a class="headerlink" href="#persosim-prasentation-im-rahmen-der-dif-ag-eid" title="Link to this heading"></a></h2>
+<div class="admonition hint">
+<p class="admonition-title">Hinweis</p>
+<p>Im Rahmen der 19. Sitzung der DIF AG eID beim BSI in Bonn wurde PersoSim präsentiert. Dabei wurden der aktuelle Stand des Projekts dargestellt und eine Demo zu PersoSim gegeben. Die Demo hat sich dabei von der Installation des Treibers für den virtuellen Kartenleser über die Nutzung des Simulators bis zur Kommunikation zwischen zwei HCE-Smartphones erstreckt. Anschließend wurden mit den Teilnehmern ihre Einsatzzwecke von PersoSim sowie ihre Erweiterungswünsche und Verbesserungsvorschläge diskutiert. Die Folien zum Vortrag finden sich hier: <a class="reference external" href="https://persosim.github.io/docs/DIF-AG-eID_PersoSim-Workshop_20240307.pdf">DIF-AG-eID_PersoSim-Workshop_20240307.pdf</a>.</p>
+</div>
+</section>
+<section id="weiterentwicklung-von-persosim-gestartet">
+<h2>Weiterentwicklung von PersoSim gestartet<a class="headerlink" href="#weiterentwicklung-von-persosim-gestartet" title="Link to this heading"></a></h2>
+<div class="admonition hint">
+<p class="admonition-title">Hinweis</p>
+<p>Aktuell werden neue Anforderungen für die Weiterentwicklung von PersoSim gesammelt. Dazu finden Gespräche mit unterschiedlichen Stakeholdern statt; die Anforderungen werden gesammelt, bewertet und eingeordnet, um sie dann zu implementieren. Es wird also zukünftig wieder neue Releases geben. Neuigkeiten gibt es auch über den neuen Mastodon-Account: <a class="reference external" href="https://mastodon.social/&#64;persosim">mastodon.social/&#64;persosim</a>.</p>
+</div>
+</section>
+<section id="persosim-0-18-3-veroffentlicht">
+<h2>PersoSim 0.18.3 veröffentlicht<a class="headerlink" href="#persosim-0-18-3-veroffentlicht" title="Link to this heading"></a></h2>
+<div class="admonition hint">
+<p class="admonition-title">Hinweis</p>
+<p>Der Simulator für den deutschen Personalausweis steht nun in Version 0.18.3 zur Verfügung. Die Änderungen erstrecken sich auf die Smart-eID, sodass der Simulator nun neue Profile für die Smart-eID beinhaltet, die zusätzlich mit dem Editor bearbeitet werden können.</p>
+</div>
+</section>
+<section id="persosim-jetzt-auch-auf-der-bsi-website">
+<h2>PersoSim jetzt auch auf der BSI-Website<a class="headerlink" href="#persosim-jetzt-auch-auf-der-bsi-website" title="Link to this heading"></a></h2>
+<div class="admonition hint">
+<p class="admonition-title">Hinweis</p>
+<p>Das BSI hat auf seiner Website nun eine eigene <a class="reference external" href="https://www.bsi.bund.de/PersoSim">Seite</a> für PersoSim angelegt. Dort gibt es alle Informationen zum Simulator und den dazugehörigen Tools in kompakter Form. Als Teil der eID-Infrastruktur ist PersoSim ein wichtiger Mosaikstein, um die Interoperabilität der Komponenten im deutschen eID-System sicherzustellen. Die Testinfrastruktur setzt sich zu diesem Zweck aus den einzelnen Komponenten der eID-Infrastruktur zusammen, um den Herstellern der einzelnen Komponenten Testmöglichkeiten sowie Testwerkzeuge an die Hand zu geben. Für darüber hinausgehende Tests – wie bspw. die Integration des Simulators in die bestehende Continuous Integration – stehen die Entwickler und Berater der secunet gerne zur Verfügung.</p>
+</div>
+</section>
+<section id="persosim-0-17-2-veroffentlicht">
+<h2>PersoSim 0.17.2 veröffentlicht<a class="headerlink" href="#persosim-0-17-2-veroffentlicht" title="Link to this heading"></a></h2>
+<div class="admonition hint">
+<p class="admonition-title">Hinweis</p>
+<p>Der Ausweis-Simulator PersoSim steht nun in Version 0.17.2 mit den folgenden Änderungen bereit:</p>
+<ul class="simple">
+<li><p>Remote-IFD-Schnittstelle: Aktualisierung auf v2 gemäß Ergänzung <a class="reference external" href="https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/Technische-Richtlinien/TR-nach-Thema-sortiert/tr03112/TR-03112_node.html">TR-03112-6</a> und Fehlerbehebungen bei der Verbindung mit der AusweisApp</p></li>
+<li><p>Aktualisierung der Handbücher: Die Handbücher wurden überarbeitet und stehen zudem nun auch in englischer Sprache bereit</p></li>
+<li><p>Einstellung von x86: PersoSim steht zukünftig nicht mehr für x86-Systeme bereit</p></li>
+<li><p>Kleinere Fehlerbehebungen im Simulator z. B. beim Laden von Profildateien unter Android oder der Kartenkommunikation in bestimmten Situationen</p></li>
+</ul>
+</div>
+</section>
+<section id="secuview-berichtet-uber-persosim">
+<h2>secuview berichtet über PersoSim<a class="headerlink" href="#secuview-berichtet-uber-persosim" title="Link to this heading"></a></h2>
+<div class="admonition hint">
+<p class="admonition-title">Hinweis</p>
+<p>In der Ausgabe 2/2017 der secuview gibt es einen Artikel zu PersoSim. Holger Funke beschreibt dort den Simulator und die Einsatzmöglichkeiten. Der Artikel steht im Kapitel <a class="reference internal" href="Publication.html"><span class="std std-doc">Publikationen</span></a> zur Verfügung oder direkt über diesen <a class="reference external" href="https://persosim.github.io/docs/sec_PersoSim_secuview_2_2017_offprint_DE.pdf">Link</a>.</p>
+</div>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="Intro.html" class="btn btn-neutral float-left" title="Einführung" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Zurück</a>
+        <a href="Using.html" class="btn btn-neutral float-right" title="PersoSim Simulator" accesskey="n" rel="next">Weiter <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p></p>
+  </div>
+
+  Erstellt mit <a href="https://www.sphinx-doc.org/">Sphinx</a> mit einem
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    bereitgestellt von <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>
